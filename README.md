@@ -16,7 +16,7 @@ Chinese（中文）
 
 3. 第三方链接： 游戏内包含跳转至 YouTube 频道的按钮，点击后将打开外部浏览器。YouTube 的隐私政策由其平台独立管理，请参考 YouTube 官方说明。
 
-4.权限：在安卓平台需要部分权限（如照片存储和网络）以使用截图和局域网联机
+4. 权限：在安卓平台需要部分权限（如照片存储和网络）以使用截图和局域网联机
 
 5. 联系方式： 如果您对本隐私政策有任何疑问，请联系：jiasas888@outlook.com。
 
@@ -28,6 +28,6 @@ English（英语）
 
 3.Third-party links: The game includes buttons that link to YouTube channels. Clicking on them will open an external browser. YouTube's privacy policy is managed independently by their platform. Please refer to YouTube's official instructions.
 
-4. Permissions: On Android, some permissions (like photo storage and internet access) are required to use screenshots and LAN connectivity
+4.Permissions: On Android, some permissions (like photo storage and internet access) are required to use screenshots and LAN connectivity
 
 5.Contact Information: If you have any questions about this Privacy Policy, please contact: jiasas888@outlook.com
